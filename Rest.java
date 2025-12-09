@@ -10,11 +10,8 @@ public class Rest extends StatusMove {
 
     @Override
     protected void applySelfEffects(Pokemon p) {
-            System.out.println(p.getHP());
         p.setMod(Stat.HP, (int) - (p.getStat(Stat.HP) - p.getHP()));
         p.addEffect(new Effect().condition(Status.SLEEP).turns(2));
-            System.out.println(p.getHP());
-
     }
 
     @Override

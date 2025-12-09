@@ -16,5 +16,4 @@ public class WakeUpSlap extends PhysicalMove{
     @Override protected String describe(){
         return "использует WakeUpSlap на противнике!";
     }
-
 }
